@@ -1,0 +1,13 @@
+fastapi
+uvicorn[standard]
+google-genai
+prophet
+scikit-learn
+pandas
+numpy
+pydantic
+pydantic-settings
+python-dotenv
+httpx
+scipy
+joblib
